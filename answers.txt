@@ -1,0 +1,30 @@
+Exercise 1: Process Creation
+fork() creates a child process. It returns 0 in the child process,
+the child PID in the parent process, and -1 if it fails.
+getpid() returns the ID of the current process.
+
+Exercise 2: Background Processes
+sleep 300 & runs the sleep command in the background for 300 seconds.
+The jobs command displays the jobs in the current shell.
+
+Exercise 3: Stopping Processes
+ps aux displays running processes and grep sleep filters the results.
+The kill command sends a signal to terminate the selected process.
+Running ps again checks whether the process is still running.
+
+Exercise 4: Pausing and Resuming
+$! returns the PID of the last background process.
+kill -STOP pauses the process, and kill -CONT resumes it.
+The jobs command shows the process status.
+
+Exercise 5: Linker
+file1.c defines the hello() function, while file2.c declares and calls it.
+The linker combines the object files into one executable and connects
+function calls with their definitions. Changing the message in file1.c
+and rebuilding the program changes the output.
+
+Exercise 6: Loader
+simple_program.c prints a message on the screen.
+The loader loads the executable into memory and prepares it for execution.
+The dynamic loader loads the required shared libraries.
+The ldd command displays the shared libraries required by the program.
