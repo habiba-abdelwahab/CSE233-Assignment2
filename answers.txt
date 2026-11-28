@@ -28,3 +28,9 @@ simple_program.c prints a message on the screen.
 The loader loads the executable into memory and prepares it for execution.
 The dynamic loader loads the required shared libraries.
 The ldd command displays the shared libraries required by the program.
+
+Makefile Explanation
+The Makefile uses GCC to compile the C files into three executable programs.
+It compiles file1.c and file2.c into object files and links them into output_program.
+The make command builds the programs, make run builds and runs them, and
+make clean removes the generated executable and object files.
